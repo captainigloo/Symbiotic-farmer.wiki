@@ -24,3 +24,9 @@ Welcome to the pH-pid-controller wiki!
 # Complete hardware configuration :
 
 <img src="https://github.com/captainigloo/pH-pid-controller/blob/master/docs/Full.jpg" width="600">
+
+# Tests i2c.py
+
+
+
+<img src="https://github.com/captainigloo/pH-pid-controller/blob/master/docs/I2C_EZO.png" width="600">
