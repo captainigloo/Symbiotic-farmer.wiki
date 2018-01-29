@@ -1,6 +1,6 @@
 **Open link in new tab : [Ctrl + click]**
 
-# 2. Parts List / Bill of materials (BOM)
+# 2. Parts List / Bill of materials (BOM).
 
 ## 2.1. Single-board computer (Mainboard)
 - 2.1.1. [Raspberry PI3 (B3)](https://www.raspberrypi.org/products/raspberry-pi-3-model-b/)
