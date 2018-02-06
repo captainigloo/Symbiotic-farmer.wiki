@@ -18,6 +18,7 @@ i2c-1   i2c             bcm2835 I2C adapter                     I2C adapter
 ```shell
 sudo gpio readall
 ```
+
  +-----+-----+---------+------+---+---Pi 3---+---+------+---------+-----+-----+
  | BCM | wPi |   Name  | Mode | V | Physical | V | Mode | Name    | wPi | BCM |
  +-----+-----+---------+------+---+----++----+---+------+---------+-----+-----+
