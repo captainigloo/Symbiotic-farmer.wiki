@@ -2,19 +2,22 @@
 
 ## 4.1. I²C setting prerequisites
 
-Get I²C devices
+List I²C devices
 
 ```shell
 sudo i2cdetect -l
 ```
-i2c-1   i2c             bcm2835 I2C adapter                     I2C adapter
+
+__i2c-1   i2c             bcm2835 I2C adapter                     I2C adapter__
 
 Raspberry Pi3, add i2c-0  
 
 ```shell
 sudo i2cdetect -l
 ```
-i2c-1   i2c             bcm2835 I2C adapter                     I2C adapter
+
+__i2c-1   i2c             bcm2835 I2C adapter                     I2C adapter__
+
 ```shell
 sudo gpio readall
 ```
