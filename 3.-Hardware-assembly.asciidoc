@@ -4,10 +4,12 @@
 
 Raspberry Pi3, add i2c-0  
 
-@sudo i2cdetect -l@
+sudo i2cdetect -l
+
 i2c-1   i2c             bcm2835 I2C adapter                     I2C adapter
 
 sudo gpio readall
+
  +-----+-----+---------+------+---+---Pi 3---+---+------+---------+-----+-----+
  | BCM | wPi |   Name  | Mode | V | Physical | V | Mode | Name    | wPi | BCM |
  +-----+-----+---------+------+---+----++----+---+------+---------+-----+-----+
