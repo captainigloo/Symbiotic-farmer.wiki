@@ -1,5 +1,7 @@
 `<addr>`
 
+> We're living the future so
+
 ## 4.1. I²C setting prerequisites
 
 List I²C devices
