@@ -4,8 +4,9 @@
 
 Get I²C devices
 
+```shell
 sudo i2cdetect -l
-
+```
 i2c-1   i2c             bcm2835 I2C adapter                     I2C adapter
 
 Raspberry Pi3, add i2c-0  
